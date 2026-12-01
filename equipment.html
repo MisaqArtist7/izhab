@@ -10,23 +10,44 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/izhab-logo.svg" />
     <link rel="stylesheet" href="./dist/output.css" />
   </head>
   <body class="min-h-screen bg-slate-50 text-slate-900 antialiased selection:bg-amber-500/20 selection:text-amber-900">
+    <!-- Top Corporate Info Bar -->
+    <div class="hidden border-b border-slate-800 bg-industrial-950 text-xs text-slate-300 md:block">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
+        <div class="flex items-center gap-3">
+          <span class="font-semibold tracking-wide text-white">IZHAB İÇ VE DIŞ TİC. LTD. ŞTİ.</span>
+          <span class="text-slate-600">|</span>
+          <span class="text-slate-400">İzmir, Türkiye</span>
+        </div>
+        <div class="flex items-center gap-5">
+          <a href="tel:+905321778752" class="transition hover:text-amber-400">+90 532 177 87 52</a>
+          <a href="tel:+902324870335" class="transition hover:text-amber-400">+90 232 487 03 35</a>
+          <a href="mailto:sourcing@izhab.org" class="font-medium text-amber-400 transition hover:text-amber-300">
+            sourcing@izhab.org
+          </a>
+        </div>
+      </div>
+    </div>
+
     <!-- Header -->
     <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
       <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <a href="./index.html" class="group flex items-center gap-3">
-          <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-industrial-950 text-amber-400 shadow-sm transition group-hover:bg-industrial-900">
-            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
-            </svg>
-          </div>
+          <img
+            src="./assets/images/izhab-logo.svg"
+            alt="IZHAB Logo"
+            class="h-11 w-11 shrink-0 transition group-hover:scale-105"
+          />
           <div>
-            <span class="block text-lg font-extrabold tracking-tight text-slate-950">IZHAB</span>
-            <span class="block text-[11px] font-medium uppercase tracking-wider text-slate-500">
-              Industrial Sourcing &amp; Trading
+            <span class="block text-xl font-extrabold leading-none tracking-tight text-slate-950">IZHAB</span>
+            <span class="mt-0.5 block text-[10px] font-bold uppercase tracking-wider text-amber-700">
+              İÇ VE DIŞ TİC. LTD. ŞTİ.
+            </span>
+            <span class="block text-[9px] font-medium uppercase tracking-widest text-slate-500">
+              International Trading Company
             </span>
           </div>
         </a>
@@ -356,12 +377,20 @@
       <div class="mx-auto max-w-7xl px-6 py-16">
         <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           <div class="lg:col-span-4">
-            <span class="text-lg font-extrabold tracking-tight text-white">IZHAB</span>
-            <p class="mt-1 text-xs font-semibold uppercase tracking-wider text-amber-400">
-              International Industrial Equipment Sourcing &amp; Trading
-            </p>
+            <div class="flex items-center gap-3">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white p-1.5 shadow-xs">
+                <img src="./assets/images/izhab-logo.svg" alt="IZHAB Logo" class="h-full w-full" />
+              </div>
+              <div>
+                <span class="block text-lg font-extrabold tracking-tight text-white">IZHAB</span>
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-amber-400">
+                  İÇ VE DIŞ TİC. LTD. ŞTİ.
+                </span>
+              </div>
+            </div>
             <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-400">
-              Connecting businesses with international manufacturers, suppliers and industrial equipment sources.
+              International Industrial Equipment Sourcing &amp; Trading — Connecting businesses with international
+              manufacturers, suppliers and industrial equipment sources.
             </p>
           </div>
 
@@ -371,27 +400,47 @@
               <li><a href="./index.html" class="transition hover:text-white">Home</a></li>
               <li><a href="./equipment.html" class="transition hover:text-white">Equipment</a></li>
               <li><a href="./sourcing-services.html" class="transition hover:text-white">Sourcing Services</a></li>
-              <li><a href="./industries.html" class="transition hover:text-white">Industries</a></li>
+              <li><a href="./industries.html" class="transition hover:text-white">Industries We Support</a></li>
               <li><a href="./about.html" class="transition hover:text-white">About IZHAB</a></li>
               <li><a href="./contact.html" class="transition hover:text-white">Contact</a></li>
             </ul>
           </div>
 
-          <div class="lg:col-span-3">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-white">Main Equipment Categories</h3>
+          <div class="lg:col-span-2">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-white">Equipment</h3>
             <ul class="mt-4 space-y-2.5 text-sm">
               <li><a href="./equipment.html" class="transition hover:text-white">Industrial Machinery</a></li>
               <li><a href="./equipment.html" class="transition hover:text-white">Pumps &amp; Fluid Handling</a></li>
-              <li><a href="./equipment.html" class="transition hover:text-white">Power &amp; Energy Equipment</a></li>
+              <li><a href="./equipment.html" class="transition hover:text-white">Power &amp; Energy</a></li>
               <li><a href="./equipment.html" class="transition hover:text-white">Material Handling</a></li>
               <li><a href="./equipment.html" class="transition hover:text-white">Process Equipment</a></li>
               <li><a href="./equipment.html" class="transition hover:text-white">Industrial Components</a></li>
             </ul>
           </div>
 
-          <div class="lg:col-span-3">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-white">Contact</h3>
+          <div class="lg:col-span-4">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-white">Contact &amp; Head Office</h3>
             <ul class="mt-4 space-y-2.5 text-sm">
+              <li>
+                <span class="text-slate-500">Address:</span>
+                <span class="text-slate-300">
+                  Güven Mahallesi Menderes Caddesi No: 316 - Kat 1, Şirinyer - Buca / İZMİR, Türkiye
+                </span>
+              </li>
+              <li>
+                <span class="text-slate-500">Contact Tel:</span>
+                <a href="tel:+905321778752" class="text-slate-300 transition hover:text-white">+90 532 177 87 52</a>
+              </li>
+              <li>
+                <span class="text-slate-500">Head Office Tel:</span>
+                <a href="tel:+902324870335" class="text-slate-300 transition hover:text-white">+90 232 487 03 35</a>
+              </li>
+              <li>
+                <span class="text-slate-500">Email:</span>
+                <a href="mailto:sourcing@izhab.org" class="text-amber-400 transition hover:text-amber-300">
+                  sourcing@izhab.org
+                </a>
+              </li>
               <li>
                 <span class="text-slate-500">Website:</span>
                 <a
@@ -403,20 +452,15 @@
                   www.izhab.org
                 </a>
               </li>
-              <li>
-                <span class="text-slate-500">Email:</span>
-                <span class="text-slate-300">[Official Company Email]</span>
-              </li>
-              <li>
-                <span class="text-slate-500">Location:</span>
-                <span class="text-slate-300">Türkiye</span>
-              </li>
             </ul>
           </div>
         </div>
 
-        <div class="mt-12 border-t border-slate-800/80 pt-8 text-xs text-slate-500">
-          &copy; IZHAB. All Rights Reserved.
+        <div class="mt-12 flex flex-col gap-3 border-t border-slate-800/80 pt-8 text-xs text-slate-500 md:flex-row md:items-center md:justify-between">
+          <div>&copy; IZHAB İÇ VE DIŞ TİC. LTD. ŞTİ. All Rights Reserved.</div>
+          <div class="text-[11px] text-slate-500">
+            Şirinyer V.D.: 4610446004 &nbsp;&middot;&nbsp; Ticaret Sicil No.: 174330 &nbsp;&middot;&nbsp; Mersis No.: 9491164427296352
+          </div>
         </div>
       </div>
     </footer>

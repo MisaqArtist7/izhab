@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" aria-label="IZHAB Logo">
+  <!-- Outer subtle orbital arc (left-bottom navy swoosh) -->
+  <path
+    d="M16 74 C10 88, 22 104, 48 96 C74 88, 98 62, 102 32 C104 20, 99 12, 92 9 C97 16, 97 26, 94 37 C88 61, 66 83, 42 89 C26 93, 17 85, 16 74 Z"
+    fill="#23295E"
+  />
+  <!-- Upper-left to right-bottom warm orange industrial arc -->
+  <path
+    d="M32 22 C49 10, 76 11, 93 26 C108 39, 111 63, 100 81 C95 89, 88 94, 81 97 C91 88, 97 75, 97 60 C97 39, 80 22, 58 22 C48 22, 39 25, 32 30 Z"
+    fill="#D96B27"
+  />
+  <!-- Pixel/square globe mosaic (navy) -->
+  <g fill="#23295E">
+    <rect x="33" y="34" width="7" height="7" rx="1" />
+    <rect x="43" y="31" width="6" height="6" rx="1" />
+    <rect x="27" y="44" width="7" height="7" rx="1" />
+    <rect x="37" y="44" width="8" height="8" rx="1" />
+    <rect x="48" y="41" width="6" height="6" rx="1" />
+    <rect x="24" y="54" width="7" height="7" rx="1" />
+    <rect x="34" y="55" width="8" height="8" rx="1" />
+    <rect x="45" y="52" width="7" height="7" rx="1" />
+    <rect x="55" y="49" width="6" height="6" rx="1" />
+    <rect x="28" y="65" width="7" height="7" rx="1" />
+    <rect x="39" y="66" width="8" height="8" rx="1" />
+    <rect x="50" y="63" width="7" height="7" rx="1" />
+    <rect x="61" y="59" width="6" height="6" rx="1" />
+    <rect x="48" y="75" width="7" height="7" rx="1" />
+    <rect x="60" y="72" width="6" height="6" rx="1" />
+    <rect x="70" y="67" width="6" height="6" rx="1" />
+  </g>
+  <!-- Accent orange mosaic blocks -->
+  <g fill="#D96B27">
+    <rect x="68" y="44" width="6" height="6" rx="1" />
+    <rect x="76" y="52" width="7" height="7" rx="1" />
+    <rect x="68" y="57" width="6" height="6" rx="1" />
+    <rect x="78" y="63" width="6" height="6" rx="1" />
+    <rect x="71" y="76" width="6" height="6" rx="1" />
+  </g>
+</svg>
