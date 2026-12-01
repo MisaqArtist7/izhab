@@ -14,9 +14,9 @@
   </head>
   <body class="min-h-screen bg-slate-50 text-slate-900 antialiased selection:bg-amber-500/20 selection:text-amber-900">
     <!-- Header -->
-    <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+    <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
       <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <a href="./index.html" class="flex items-center gap-3 group">
+        <a href="./index.html" class="group flex items-center gap-3">
           <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-industrial-950 text-amber-400 shadow-sm transition group-hover:bg-industrial-900">
             <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
@@ -108,148 +108,189 @@
     </header>
 
     <main>
-      <!-- Page Header -->
+      <!-- Visual Page Header -->
       <section class="relative overflow-hidden bg-industrial-950 text-white">
-        <div class="bg-tech-grid absolute inset-0 opacity-60"></div>
-        <div class="relative mx-auto max-w-7xl px-6 py-20 sm:py-24">
+        <img
+          src="./assets/images/cat-process.jpg"
+          alt="Industrial process facility stainless steel vessels and equipment"
+          class="absolute inset-0 h-full w-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-industrial-950/95 via-industrial-950/80 to-industrial-950/45"></div>
+
+        <div class="relative mx-auto max-w-7xl px-6 py-24 sm:py-28">
           <p class="text-xs font-bold uppercase tracking-widest text-amber-400">04. Industries We Support</p>
-          <h1 class="mt-3 max-w-4xl text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+          <h1 class="mt-3 max-w-3xl text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
             Supporting Industrial Requirements Across Different Sectors
           </h1>
-          <div class="mt-6 max-w-3xl space-y-4 text-base leading-relaxed text-slate-300 sm:text-lg">
-            <p>
-              Industrial equipment requirements vary depending on the application, operating environment and technical
-              demands of each industry.
-            </p>
-            <p>
-              IZHAB supports businesses in different industrial sectors by identifying suitable machinery, equipment and
-              supply sources according to their specific requirements.
-            </p>
-          </div>
+          <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
+            IZHAB supports businesses in different industrial sectors by identifying suitable machinery, equipment and
+            supply sources tailored to each operating environment.
+          </p>
         </div>
       </section>
 
-      <!-- Industry Sectors -->
+      <!-- Visual Industry Sectors Grid -->
       <section class="py-20 sm:py-24">
         <div class="mx-auto max-w-7xl px-6">
           <div class="max-w-2xl">
             <p class="text-xs font-bold uppercase tracking-widest text-amber-600">Sectors</p>
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Industry Sectors</h2>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">Industry Sectors</h2>
           </div>
 
           <div class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             <!-- Sector 1 -->
-            <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-xs transition hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-industrial-950 text-amber-400">
-                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" />
-                </svg>
+            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:border-amber-500/40 hover:shadow-xl">
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-pumps.jpg"
+                  alt="Water and wastewater industrial pumping systems"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/80 via-industrial-950/20 to-transparent"></div>
+                <h3 class="absolute bottom-4 left-5 right-5 text-xl font-bold text-white">Water &amp; Wastewater</h3>
               </div>
-              <h3 class="mt-6 text-xl font-bold text-slate-950">Water &amp; Wastewater</h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                Industrial pumps, pumping systems, water transfer equipment and related machinery for water treatment,
-                wastewater handling and infrastructure applications.
-              </p>
+              <div class="p-6">
+                <p class="text-sm leading-relaxed text-slate-600">
+                  Industrial pumps, pumping systems, water transfer equipment and machinery for water treatment,
+                  wastewater handling and infrastructure.
+                </p>
+              </div>
             </article>
 
             <!-- Sector 2 -->
-            <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-xs transition hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-industrial-950 text-amber-400">
-                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
+            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:border-amber-500/40 hover:shadow-xl">
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-machinery.jpg"
+                  alt="Manufacturing and production CNC machinery"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/80 via-industrial-950/20 to-transparent"></div>
+                <h3 class="absolute bottom-4 left-5 right-5 text-xl font-bold text-white">
+                  Manufacturing &amp; Production
+                </h3>
               </div>
-              <h3 class="mt-6 text-xl font-bold text-slate-950">Manufacturing &amp; Production</h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                Production machinery, manufacturing equipment, industrial components and spare parts for different
-                manufacturing operations.
-              </p>
+              <div class="p-6">
+                <p class="text-sm leading-relaxed text-slate-600">
+                  Production machinery, manufacturing equipment, industrial components and spare parts for diverse
+                  manufacturing operations.
+                </p>
+              </div>
             </article>
 
             <!-- Sector 3 -->
-            <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-xs transition hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-industrial-950 text-amber-400">
-                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
-                </svg>
+            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:border-amber-500/40 hover:shadow-xl">
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-power.jpg"
+                  alt="Energy and utilities power generation equipment"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/80 via-industrial-950/20 to-transparent"></div>
+                <h3 class="absolute bottom-4 left-5 right-5 text-xl font-bold text-white">Energy &amp; Utilities</h3>
               </div>
-              <h3 class="mt-6 text-xl font-bold text-slate-950">Energy &amp; Utilities</h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                Power generation equipment, electrical systems, auxiliary equipment and related industrial products for
-                energy and utility applications.
-              </p>
+              <div class="p-6">
+                <p class="text-sm leading-relaxed text-slate-600">
+                  Power generation equipment, electrical systems, auxiliary equipment and industrial products for
+                  energy and utility applications.
+                </p>
+              </div>
             </article>
 
             <!-- Sector 4 -->
-            <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-xs transition hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-industrial-950 text-amber-400">
-                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4" />
-                </svg>
+            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:border-amber-500/40 hover:shadow-xl">
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-handling.jpg"
+                  alt="Construction and infrastructure material handling systems"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/80 via-industrial-950/20 to-transparent"></div>
+                <h3 class="absolute bottom-4 left-5 right-5 text-xl font-bold text-white">
+                  Construction &amp; Infrastructure
+                </h3>
               </div>
-              <h3 class="mt-6 text-xl font-bold text-slate-950">Construction &amp; Infrastructure</h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                Industrial machinery, pumping equipment, material handling systems and specialized equipment used in
-                construction and infrastructure projects.
-              </p>
+              <div class="p-6">
+                <p class="text-sm leading-relaxed text-slate-600">
+                  Industrial machinery, pumping equipment, material handling systems and specialized equipment for
+                  construction and infrastructure projects.
+                </p>
+              </div>
             </article>
 
             <!-- Sector 5 -->
-            <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-xs transition hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-industrial-950 text-amber-400">
-                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
-                </svg>
+            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:border-amber-500/40 hover:shadow-xl">
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-specialized.jpg"
+                  alt="Mining and material processing heavy industrial machinery"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/80 via-industrial-950/20 to-transparent"></div>
+                <h3 class="absolute bottom-4 left-5 right-5 text-xl font-bold text-white">
+                  Mining &amp; Material Processing
+                </h3>
               </div>
-              <h3 class="mt-6 text-xl font-bold text-slate-950">Mining &amp; Material Processing</h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                Industrial equipment, material handling machinery, processing systems and associated mechanical
-                components for mining and material processing applications.
-              </p>
+              <div class="p-6">
+                <p class="text-sm leading-relaxed text-slate-600">
+                  Industrial equipment, material handling machinery, processing systems and heavy mechanical components
+                  for mining and material processing.
+                </p>
+              </div>
             </article>
 
             <!-- Sector 6 -->
-            <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-xs transition hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-industrial-950 text-amber-400">
-                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
-                </svg>
+            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:border-amber-500/40 hover:shadow-xl">
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-process.jpg"
+                  alt="Industrial process facilities and utility systems"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/80 via-industrial-950/20 to-transparent"></div>
+                <h3 class="absolute bottom-4 left-5 right-5 text-xl font-bold text-white">
+                  Industrial Process Facilities
+                </h3>
               </div>
-              <h3 class="mt-6 text-xl font-bold text-slate-950">Industrial Process Facilities</h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                Process equipment, utility systems, pumps, mechanical components and specialized machinery required in
-                industrial facilities.
-              </p>
+              <div class="p-6">
+                <p class="text-sm leading-relaxed text-slate-600">
+                  Process equipment, utility systems, pumps, mechanical components and specialized machinery required
+                  in industrial facilities.
+                </p>
+              </div>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- Closing Section -->
-      <section class="bg-industrial-950 py-20 text-white sm:py-24">
-        <div class="mx-auto max-w-7xl px-6">
-          <div class="relative overflow-hidden rounded-3xl border border-slate-800 bg-industrial-900 px-8 py-14 sm:px-14 sm:py-16">
-            <div class="bg-tech-grid absolute inset-0 opacity-40"></div>
-            <div class="relative max-w-3xl">
-              <h2 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-                Different Industries. Different Requirements. One Sourcing Approach.
-              </h2>
-              <p class="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
-                Whatever the industrial application, our focus is to understand the requirement and explore relevant
-                international supply opportunities.
-              </p>
-              <div class="mt-8">
-                <a
-                  href="./contact.html"
-                  class="inline-flex items-center gap-2 rounded-lg bg-amber-500 px-6 py-3.5 text-sm font-semibold text-slate-950 transition hover:bg-amber-400"
-                >
-                  Request Equipment
-                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                  </svg>
-                </a>
-              </div>
+      <!-- Closing Visual CTA -->
+      <section class="relative overflow-hidden bg-industrial-950 py-24 text-white">
+        <img
+          src="./assets/images/sourcing-logistics.jpg"
+          alt="Global industrial supply logistics"
+          class="absolute inset-0 h-full w-full object-cover object-center opacity-35"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-industrial-950/95 via-industrial-950/85 to-industrial-950/60"></div>
+
+        <div class="relative mx-auto max-w-7xl px-6">
+          <div class="max-w-3xl">
+            <h2 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+              Different Industries. Different Requirements. One Sourcing Approach.
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-slate-200 sm:text-lg">
+              Whatever the industrial application, our focus is to understand the requirement and explore relevant
+              international supply opportunities.
+            </p>
+            <div class="mt-8">
+              <a
+                href="./contact.html"
+                class="inline-flex items-center gap-2 rounded-lg bg-amber-500 px-7 py-4 text-sm font-bold text-slate-950 transition hover:bg-amber-400"
+              >
+                Request Equipment
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
             </div>
           </div>
         </div>

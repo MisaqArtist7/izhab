@@ -14,9 +14,9 @@
   </head>
   <body class="min-h-screen bg-slate-50 text-slate-900 antialiased selection:bg-amber-500/20 selection:text-amber-900">
     <!-- Header -->
-    <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+    <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
       <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <a href="./index.html" class="flex items-center gap-3 group">
+        <a href="./index.html" class="group flex items-center gap-3">
           <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-industrial-950 text-amber-400 shadow-sm transition group-hover:bg-industrial-900">
             <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
@@ -108,25 +108,29 @@
     </header>
 
     <main>
-      <!-- Hero Section -->
+      <!-- Full-Bleed Visual Hero Section -->
       <section class="relative overflow-hidden bg-industrial-950 text-white">
-        <div class="bg-tech-grid absolute inset-0 opacity-60"></div>
-        <div class="absolute -top-24 right-0 h-96 w-96 rounded-full bg-amber-500/10 blur-3xl"></div>
-        <div class="absolute bottom-0 left-1/4 h-72 w-72 rounded-full bg-sky-500/10 blur-3xl"></div>
+        <img
+          src="./assets/images/hero-industrial.jpg"
+          alt="Modern industrial manufacturing and heavy CNC machinery facility"
+          class="absolute inset-0 h-full w-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-industrial-950/95 via-industrial-950/75 to-industrial-950/35"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-industrial-950 via-transparent to-industrial-950/30"></div>
 
-        <div class="relative mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:py-36">
+        <div class="relative mx-auto max-w-7xl px-6 py-28 sm:py-36 lg:py-44">
           <div class="max-w-3xl">
-            <div class="inline-flex items-center gap-2 rounded-full border border-amber-500/30 bg-amber-500/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-amber-300">
+            <div class="inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-industrial-950/60 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-amber-300 backdrop-blur-sm">
               <span class="h-1.5 w-1.5 rounded-full bg-amber-400"></span>
               International Industrial Equipment Sourcing &amp; Trading
             </div>
 
-            <h1 class="mt-6 text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 class="mt-6 text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
               Industrial Equipment Sourcing.
-              <span class="text-amber-400">Without Boundaries.</span>
+              <span class="block text-amber-400">Without Boundaries.</span>
             </h1>
 
-            <p class="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300 sm:text-xl">
+            <p class="mt-6 max-w-xl text-lg leading-relaxed text-slate-200 sm:text-xl">
               Connecting businesses with the right machinery, industrial equipment and reliable supply sources across
               international markets.
             </p>
@@ -134,7 +138,7 @@
             <div class="mt-10 flex flex-wrap items-center gap-4">
               <a
                 href="./equipment.html"
-                class="inline-flex items-center gap-2.5 rounded-lg bg-amber-500 px-6 py-3.5 text-sm font-semibold text-slate-950 shadow-lg shadow-amber-500/20 transition hover:bg-amber-400"
+                class="inline-flex items-center gap-2.5 rounded-lg bg-amber-500 px-7 py-4 text-sm font-bold text-slate-950 shadow-lg shadow-amber-500/25 transition hover:bg-amber-400"
               >
                 Explore Equipment
                 <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -142,8 +146,8 @@
                 </svg>
               </a>
               <a
-                href="#closing-cta"
-                class="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900/70 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-slate-500 hover:bg-slate-800"
+                href="./contact.html"
+                class="inline-flex items-center gap-2 rounded-lg border border-white/25 bg-white/10 px-7 py-4 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20"
               >
                 Request Equipment
               </a>
@@ -152,176 +156,307 @@
         </div>
       </section>
 
-      <!-- Introduction Section -->
-      <section class="border-b border-slate-200 bg-white py-20 sm:py-24">
+      <!-- Our Main Areas — Image-First Grid -->
+      <section class="bg-white py-20 sm:py-24">
         <div class="mx-auto max-w-7xl px-6">
-          <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
-            <div class="lg:col-span-5">
-              <p class="text-xs font-bold uppercase tracking-widest text-amber-600">About IZHAB</p>
-              <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
-                Practical Sourcing Solutions Across Global Markets
-              </h2>
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-widest text-amber-600">Core Equipment Scope</p>
+              <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">Our Main Areas</h2>
             </div>
-            <div class="space-y-5 text-base leading-relaxed text-slate-600 sm:text-lg lg:col-span-7">
-              <p>
-                IZHAB is an international trading company specializing in the sourcing, procurement and supply of
-                industrial machinery, equipment, components and spare parts.
-              </p>
-              <p>
-                We help businesses identify suitable manufacturers and suppliers, explore international purchasing
-                opportunities and manage commercial transactions from initial inquiry to shipment coordination.
-              </p>
-              <p>
-                With a focus on practical sourcing solutions and international trade, we connect industrial
-                requirements with relevant supply opportunities across global markets.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Our Main Areas -->
-      <section class="bg-slate-50 py-20 sm:py-24">
-        <div class="mx-auto max-w-7xl px-6">
-          <div class="max-w-2xl">
-            <p class="text-xs font-bold uppercase tracking-widest text-amber-600">Core Sectors</p>
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Our Main Areas</h2>
+            <a
+              href="./equipment.html"
+              class="inline-flex items-center gap-2 text-sm font-semibold text-amber-600 transition hover:text-amber-700"
+            >
+              View All 8 Equipment Categories
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
           </div>
 
-          <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             <!-- Area 1 -->
-            <div class="group rounded-2xl border border-slate-200 bg-white p-7 shadow-xs transition hover:-translate-y-0.5 hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-slate-950 text-amber-400">
-                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
+            <a
+              href="./equipment.html"
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:-translate-y-1 hover:border-amber-500/40 hover:shadow-xl"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-machinery.jpg"
+                  alt="Industrial CNC production machinery"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/70 via-transparent to-transparent"></div>
+                <span class="absolute bottom-3 left-3 rounded-md bg-industrial-950/80 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-amber-400 backdrop-blur-xs">
+                  01 / Machinery
+                </span>
               </div>
-              <h3 class="mt-6 text-lg font-bold text-slate-950">Industrial Machinery</h3>
-              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
-                Production machinery, manufacturing equipment and specialized industrial machines for different
-                applications.
-              </p>
-            </div>
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-slate-950 group-hover:text-amber-600 transition">
+                  Industrial Machinery
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                  Production machinery, manufacturing equipment and specialized industrial machines.
+                </p>
+              </div>
+            </a>
 
             <!-- Area 2 -->
-            <div class="group rounded-2xl border border-slate-200 bg-white p-7 shadow-xs transition hover:-translate-y-0.5 hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-slate-950 text-amber-400">
-                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" />
-                </svg>
+            <a
+              href="./equipment.html"
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:-translate-y-1 hover:border-amber-500/40 hover:shadow-xl"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-pumps.jpg"
+                  alt="Industrial centrifugal pumps and fluid handling manifolds"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/70 via-transparent to-transparent"></div>
+                <span class="absolute bottom-3 left-3 rounded-md bg-industrial-950/80 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-amber-400 backdrop-blur-xs">
+                  02 / Fluid Systems
+                </span>
               </div>
-              <h3 class="mt-6 text-lg font-bold text-slate-950">Pumps &amp; Fluid Handling</h3>
-              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
-                Industrial pumps, pumping systems and equipment for water, wastewater and industrial fluid applications.
-              </p>
-            </div>
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-slate-950 group-hover:text-amber-600 transition">
+                  Pumps &amp; Fluid Handling
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                  Industrial pumps and pumping systems for water, wastewater and fluid processes.
+                </p>
+              </div>
+            </a>
 
             <!-- Area 3 -->
-            <div class="group rounded-2xl border border-slate-200 bg-white p-7 shadow-xs transition hover:-translate-y-0.5 hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-slate-950 text-amber-400">
-                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
-                </svg>
+            <a
+              href="./equipment.html"
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:-translate-y-1 hover:border-amber-500/40 hover:shadow-xl"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-power.jpg"
+                  alt="Industrial power generation turbine and electrical switchgear"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/70 via-transparent to-transparent"></div>
+                <span class="absolute bottom-3 left-3 rounded-md bg-industrial-950/80 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-amber-400 backdrop-blur-xs">
+                  03 / Power &amp; Energy
+                </span>
               </div>
-              <h3 class="mt-6 text-lg font-bold text-slate-950">Power &amp; Energy Equipment</h3>
-              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
-                Power generation equipment, electrical systems and related industrial components.
-              </p>
-            </div>
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-slate-950 group-hover:text-amber-600 transition">
+                  Power &amp; Energy Equipment
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                  Power generation equipment, electrical systems and related industrial components.
+                </p>
+              </div>
+            </a>
 
             <!-- Area 4 -->
-            <div class="group rounded-2xl border border-slate-200 bg-white p-7 shadow-xs transition hover:-translate-y-0.5 hover:border-amber-500/40 hover:shadow-md">
-              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-slate-950 text-amber-400">
-                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" />
-                </svg>
+            <a
+              href="./equipment.html"
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:-translate-y-1 hover:border-amber-500/40 hover:shadow-xl"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-900">
+                <img
+                  src="./assets/images/cat-spares.jpg"
+                  alt="Precision industrial mechanical spare parts, bearings and gears"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-industrial-950/70 via-transparent to-transparent"></div>
+                <span class="absolute bottom-3 left-3 rounded-md bg-industrial-950/80 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-amber-400 backdrop-blur-xs">
+                  04 / Components
+                </span>
               </div>
-              <h3 class="mt-6 text-lg font-bold text-slate-950">Industrial Equipment &amp; Components</h3>
-              <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
-                Process equipment, material handling systems, mechanical components and industrial spare parts.
-              </p>
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-slate-950 group-hover:text-amber-600 transition">
+                  Equipment &amp; Components
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                  Process equipment, material handling systems, mechanical components and spare parts.
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual Industrial Machinery Showcase (Bento Gallery) -->
+      <section class="border-y border-slate-200 bg-slate-100/80 py-20 sm:py-24">
+        <div class="mx-auto max-w-7xl px-6">
+          <div class="grid gap-10 lg:grid-cols-12 lg:items-center">
+            <!-- Left: Multi-Image Industrial Showcase -->
+            <div class="grid grid-cols-2 gap-4 lg:col-span-7">
+              <div class="col-span-2 overflow-hidden rounded-2xl shadow-md">
+                <img
+                  src="./assets/images/cat-specialized.jpg"
+                  alt="Specialized heavy industrial hydraulic press and automated gantry machine"
+                  class="aspect-[16/9] w-full object-cover"
+                />
+              </div>
+              <div class="overflow-hidden rounded-2xl shadow-md">
+                <img
+                  src="./assets/images/cat-process.jpg"
+                  alt="Stainless steel industrial process vessels and heat exchangers"
+                  class="aspect-[4/3] w-full object-cover"
+                />
+              </div>
+              <div class="overflow-hidden rounded-2xl shadow-md">
+                <img
+                  src="./assets/images/cat-automation.jpg"
+                  alt="Industrial electrical automation cabinet and PLC control modules"
+                  class="aspect-[4/3] w-full object-cover"
+                />
+              </div>
+            </div>
+
+            <!-- Right: Concise Editorial Intro -->
+            <div class="lg:col-span-5">
+              <p class="text-xs font-bold uppercase tracking-widest text-amber-600">About IZHAB</p>
+              <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">
+                Specialized Global Industrial Trading
+              </h2>
+              <div class="mt-6 space-y-4 text-base leading-relaxed text-slate-600">
+                <p>
+                  IZHAB is an international trading company specializing in the sourcing, procurement and supply of
+                  industrial machinery, equipment, components and spare parts.
+                </p>
+                <p>
+                  We help businesses identify suitable manufacturers and suppliers, explore international purchasing
+                  opportunities and manage commercial transactions from initial inquiry to shipment coordination.
+                </p>
+                <p>
+                  With a focus on practical sourcing solutions and international trade, we connect industrial
+                  requirements with relevant supply opportunities across global markets.
+                </p>
+              </div>
+              <div class="mt-8">
+                <a
+                  href="./about.html"
+                  class="inline-flex items-center gap-2 rounded-lg bg-industrial-950 px-5 py-3 text-sm font-semibold text-white transition hover:bg-industrial-800"
+                >
+                  About IZHAB
+                  <svg class="h-4 w-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- What We Do -->
-      <section class="border-t border-slate-200 bg-white py-20 sm:py-24">
+      <!-- What We Do — Visual Process Cards -->
+      <section class="bg-white py-20 sm:py-24">
         <div class="mx-auto max-w-7xl px-6">
           <div class="max-w-2xl">
-            <p class="text-xs font-bold uppercase tracking-widest text-amber-600">Our Process</p>
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">What We Do</h2>
+            <p class="text-xs font-bold uppercase tracking-widest text-amber-600">How We Work</p>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">What We Do</h2>
           </div>
 
-          <div class="mt-12 grid gap-8 lg:grid-cols-3">
-            <div class="relative rounded-2xl border border-slate-200 bg-slate-50/70 p-8">
-              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-amber-500/15 text-sm font-extrabold text-amber-700">
-                01
-              </span>
-              <h3 class="mt-6 text-xl font-bold text-slate-950">Finding the Right Supply Source</h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                We identify manufacturers, distributors and specialized suppliers according to each customer's equipment
-                requirements.
-              </p>
-            </div>
+          <div class="mt-10 grid gap-8 lg:grid-cols-3">
+            <!-- Step 1 -->
+            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/70 transition hover:shadow-lg">
+              <div class="relative aspect-[16/10] overflow-hidden">
+                <img
+                  src="./assets/images/cat-handling.jpg"
+                  alt="Industrial material handling conveyors and overhead crane"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <span class="absolute left-4 top-4 inline-flex h-9 w-9 items-center justify-center rounded-lg bg-amber-500 text-xs font-extrabold text-slate-950 shadow">
+                  01
+                </span>
+              </div>
+              <div class="p-7">
+                <h3 class="text-xl font-bold text-slate-950">Finding the Right Supply Source</h3>
+                <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                  We identify manufacturers, distributors and specialized suppliers according to each customer's
+                  equipment requirements.
+                </p>
+              </div>
+            </article>
 
-            <div class="relative rounded-2xl border border-slate-200 bg-slate-50/70 p-8">
-              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-amber-500/15 text-sm font-extrabold text-amber-700">
-                02
-              </span>
-              <h3 class="mt-6 text-xl font-bold text-slate-950">Evaluating Available Options</h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                We review technical specifications, commercial offers, delivery conditions and purchasing terms to help
-                customers compare available options.
-              </p>
-            </div>
+            <!-- Step 2 -->
+            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/70 transition hover:shadow-lg">
+              <div class="relative aspect-[16/10] overflow-hidden">
+                <img
+                  src="./assets/images/cat-automation.jpg"
+                  alt="Technical specification evaluation and industrial electrical control systems"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <span class="absolute left-4 top-4 inline-flex h-9 w-9 items-center justify-center rounded-lg bg-amber-500 text-xs font-extrabold text-slate-950 shadow">
+                  02
+                </span>
+              </div>
+              <div class="p-7">
+                <h3 class="text-xl font-bold text-slate-950">Evaluating Available Options</h3>
+                <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                  We review technical specifications, commercial offers, delivery conditions and purchasing terms to
+                  help customers compare available options.
+                </p>
+              </div>
+            </article>
 
-            <div class="relative rounded-2xl border border-slate-200 bg-slate-50/70 p-8">
-              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-amber-500/15 text-sm font-extrabold text-amber-700">
-                03
-              </span>
-              <h3 class="mt-6 text-xl font-bold text-slate-950">Managing International Procurement</h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                We coordinate purchasing, supplier communication, commercial documentation and international shipment
-                arrangements.
-              </p>
-            </div>
+            <!-- Step 3 -->
+            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/70 transition hover:shadow-lg">
+              <div class="relative aspect-[16/10] overflow-hidden">
+                <img
+                  src="./assets/images/sourcing-logistics.jpg"
+                  alt="International freight port and crated industrial machinery logistics"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <span class="absolute left-4 top-4 inline-flex h-9 w-9 items-center justify-center rounded-lg bg-amber-500 text-xs font-extrabold text-slate-950 shadow">
+                  03
+                </span>
+              </div>
+              <div class="p-7">
+                <h3 class="text-xl font-bold text-slate-950">Managing International Procurement</h3>
+                <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                  We coordinate purchasing, supplier communication, commercial documentation and international shipment
+                  arrangements.
+                </p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- Closing Section -->
-      <section id="closing-cta" class="bg-industrial-950 py-20 text-white sm:py-24">
-        <div class="mx-auto max-w-7xl px-6">
-          <div class="relative overflow-hidden rounded-3xl border border-slate-800 bg-industrial-900 px-8 py-14 sm:px-14 sm:py-16">
-            <div class="bg-tech-grid absolute inset-0 opacity-40"></div>
-            <div class="relative max-w-3xl">
-              <h2 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-                Looking for Specific Industrial Equipment?
-              </h2>
-              <p class="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
-                Whether you need a standard industrial machine, specialized equipment or a complete equipment package,
-                IZHAB can help you explore suitable sourcing options.
-              </p>
-              <p class="mt-3 text-base font-medium text-amber-300 sm:text-lg">
-                Tell us what you need. We will help you find the right supply opportunity.
-              </p>
-              <div class="mt-8 flex flex-wrap gap-4">
-                <a
-                  href="./equipment.html"
-                  class="inline-flex items-center gap-2 rounded-lg bg-amber-500 px-6 py-3.5 text-sm font-semibold text-slate-950 transition hover:bg-amber-400"
-                >
-                  Explore Equipment
-                </a>
-                <a
-                  href="./contact.html"
-                  class="inline-flex items-center gap-2 rounded-lg border border-slate-600 bg-slate-800/70 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-slate-400 hover:bg-slate-800"
-                >
-                  Request Equipment
-                </a>
-              </div>
+      <!-- Closing Visual CTA Section -->
+      <section id="closing-cta" class="relative overflow-hidden bg-industrial-950 py-24 text-white">
+        <img
+          src="./assets/images/sourcing-logistics.jpg"
+          alt="International industrial machinery logistics and port freight"
+          class="absolute inset-0 h-full w-full object-cover object-center opacity-35"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-industrial-950/95 via-industrial-950/85 to-industrial-950/60"></div>
+
+        <div class="relative mx-auto max-w-7xl px-6">
+          <div class="max-w-3xl">
+            <h2 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+              Looking for Specific Industrial Equipment?
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-slate-200 sm:text-lg">
+              Whether you need a standard industrial machine, specialized equipment or a complete equipment package,
+              IZHAB can help you explore suitable sourcing options.
+            </p>
+            <p class="mt-3 text-base font-semibold text-amber-400 sm:text-lg">
+              Tell us what you need. We will help you find the right supply opportunity.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a
+                href="./equipment.html"
+                class="inline-flex items-center gap-2 rounded-lg bg-amber-500 px-6 py-3.5 text-sm font-bold text-slate-950 transition hover:bg-amber-400"
+              >
+                Explore Equipment
+              </a>
+              <a
+                href="./contact.html"
+                class="inline-flex items-center gap-2 rounded-lg border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20"
+              >
+                Request Equipment
+              </a>
             </div>
           </div>
         </div>
