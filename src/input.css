@@ -30,3 +30,41 @@
     linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
   background-size: 40px 40px;
 }
+
+/* Animation on Scroll (AOS) */
+.js-aos [data-aos] {
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-duration: 700ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.js-aos [data-aos="fade-up"] {
+  transform: translate3d(0, 28px, 0);
+}
+
+.js-aos [data-aos="fade-right"] {
+  transform: translate3d(-28px, 0, 0);
+}
+
+.js-aos [data-aos="fade-left"] {
+  transform: translate3d(28px, 0, 0);
+}
+
+.js-aos [data-aos="zoom-in"] {
+  transform: scale(0.95);
+}
+
+.js-aos [data-aos].aos-animate {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js-aos [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
